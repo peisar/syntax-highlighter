@@ -27,7 +27,9 @@
     "type": "git",
     "url": "git+https://github.com/peisar/syntax-highlighter.git"
   },
-  "keywords": [],
+  "keywords": [
+    "peisar"
+  ],
   "bugs": {
     "url": "https://github.com/peisar/syntax-highlighter/issues"
   },
@@ -40,5 +42,11 @@
   },
   "publishConfig": {
     "access": "public"
-  }
+  },
+  "files": [
+    "dist/**/*",
+    "LICENSE",
+    "README.md",
+    "package.json"
+  ]
 }
